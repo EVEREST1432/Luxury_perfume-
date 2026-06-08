@@ -1,0 +1,6 @@
+{
+  "name": "Total Lifestyle Luxury Perfume",
+  "description": "An elegant multi-page platform for TOTAL LIFESTYLE LUXURY PERFUME. Explore exquisite oil perfumes, body sprays, gift sets, and unisex fragrances, and manage collections via a secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
